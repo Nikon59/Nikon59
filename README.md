@@ -14,7 +14,7 @@ Computer Science student. Interested in Linux systems, OpenWrt firmware developm
 - **Linux & Embedded:** Daily use of Arch-based distributions (Arch Linux, CachyOS, Manjaro); basic familiarity with Debian. Building OpenWrt from source (Buildroot), Linux Device Tree (DTS) configuration, and NAND/UBI flash layout on MediaTek MT7621 targets.
 - **Android / AOSP:** System settings and `CarrierConfig` overrides in GrapheneOS (`Settings`).
 - **Containers & Monitoring (Basic / Lab):** Running Docker containers with port forwarding; basic Zabbix deployment for coursework and metric inspection on existing Grafana/Prometheus dashboards.
-- **OS Installation:** Installation of desktop Windows (95–11) and Windows Server (2008 R2, 2012 R2, 2022).
+- **Windows Systems:** OS installation (Windows 95–11, Windows Server 2008 R2–2022), basic configuration (Local Group Policy, Windows Firewall, SMB shares), and system integrity recovery (`DISM`, `SFC`).
 - **Tools & Scripting:** Git, Bash, Python, ADB, Docker.
 
 ## Contact
